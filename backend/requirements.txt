@@ -1,0 +1,6 @@
+
+Flask
+Flask-Cors
+Werkzeug
+opencv-python
+numpy
